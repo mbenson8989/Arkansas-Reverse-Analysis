@@ -1,0 +1,36 @@
+{
+ "gov_2026": {
+  "figures": 2374,
+  "mismatches": 0,
+  "detail": []
+ },
+ "sen_2026": {
+  "figures": 2374,
+  "mismatches": 0,
+  "detail": []
+ },
+ "sos_2026": {
+  "figures": 2374,
+  "mismatches": 0,
+  "detail": []
+ },
+ "gov_2022": {
+  "figures": 2374,
+  "mismatches": 0,
+  "detail": []
+ },
+ "sen_2022": {
+  "figures": 2374,
+  "mismatches": 0,
+  "detail": []
+ },
+ "gov_2018": {
+  "figures": 2374,
+  "mismatches": 0,
+  "detail": []
+ },
+ "_total": {
+  "figures": 14244,
+  "mismatches": 0
+ }
+}

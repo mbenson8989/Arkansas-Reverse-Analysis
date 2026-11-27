@@ -1,0 +1,8 @@
+Arkansas Secretary of State election results (arkansas.tally-enr.com), election ID 1837
+Viewer: https://arkansas.tally-enr.com/#election=1837
+https://enr-results-api.totalresults.com/Election/GetElectionInfo?cId=arkansas&electionID=1837  http=200 bytes=50268 retrieved=2026-11-27T11:28:39-06:00
+https://enr-results-api.totalresults.com/Contest/GetContestSearchList?cid=arkansas&electionID=1837  http=200 bytes=56364 retrieved=2026-11-27T11:28:39-06:00
+https://enr-results-api.totalresults.com/Turnout/GetTurnout?cId=arkansas&electionID=1837  http=200 bytes=2122 retrieved=2026-11-27T11:28:39-06:00
+https://enr-results-api.totalresults.com/Contest/GetContestResults?cId=arkansas&electionID=1837&contestType=STW  http=200 bytes=10358 retrieved=2026-11-27T11:28:39-06:00
+https://enr-results-api.totalresults.com/Contest/GetContestResults?cId=arkansas&electionID=1837&contestType=FED  http=200 bytes=4209 retrieved=2026-11-27T11:28:39-06:00
+https://results.tally-enr.com/results/arkansas/1837/FullDataFile.json  http=200 bytes=12237545 retrieved=2026-11-27T11:28:40-06:00

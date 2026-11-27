@@ -1,0 +1,279 @@
+{
+ "outputs": {
+  "gov_2026": {
+   "csv": "data/AR_governor_2026_full_reversal_master_75_counties.csv",
+   "top10_csv": "data/AR_governor_2026_top10_injected.csv",
+   "top10": [
+    [
+     "Pulaski",
+     34976
+    ],
+    [
+     "Benton",
+     24644
+    ],
+    [
+     "Washington",
+     21663
+    ],
+    [
+     "Saline",
+     8583
+    ],
+    [
+     "Faulkner",
+     8390
+    ],
+    [
+     "Sebastian",
+     7087
+    ],
+    [
+     "Garland",
+     6275
+    ],
+    [
+     "Craighead",
+     6010
+    ],
+    [
+     "Lonoke",
+     4131
+    ],
+    [
+     "Jefferson",
+     3534
+    ]
+   ],
+   "top10_sum": 125293
+  },
+  "sen_2026": {
+   "csv": "data/AR_us_senate_2026_full_reversal_master_75_counties.csv",
+   "top10_csv": "data/AR_us_senate_2026_top10_injected.csv",
+   "top10": [
+    [
+     "Pulaski",
+     44179
+    ],
+    [
+     "Benton",
+     29189
+    ],
+    [
+     "Washington",
+     26136
+    ],
+    [
+     "Saline",
+     10672
+    ],
+    [
+     "Faulkner",
+     10541
+    ],
+    [
+     "Sebastian",
+     8835
+    ],
+    [
+     "Garland",
+     7764
+    ],
+    [
+     "Craighead",
+     7225
+    ],
+    [
+     "Lonoke",
+     5205
+    ],
+    [
+     "White",
+     4182
+    ]
+   ],
+   "top10_sum": 153928
+  },
+  "sos_2026": {
+   "csv": "data/AR_secretary_of_state_2026_full_reversal_master_75_counties.csv",
+   "top10_csv": "data/AR_secretary_of_state_2026_top10_injected.csv",
+   "top10": [
+    [
+     "Pulaski",
+     39292
+    ],
+    [
+     "Benton",
+     26026
+    ],
+    [
+     "Washington",
+     23225
+    ],
+    [
+     "Faulkner",
+     9212
+    ],
+    [
+     "Saline",
+     8977
+    ],
+    [
+     "Sebastian",
+     7872
+    ],
+    [
+     "Garland",
+     6683
+    ],
+    [
+     "Craighead",
+     6154
+    ],
+    [
+     "Lonoke",
+     4377
+    ],
+    [
+     "Jefferson",
+     3723
+    ]
+   ],
+   "top10_sum": 135541
+  },
+  "gov_2022": {
+   "csv": "data/historical/AR_governor_2022_full_reversal_75_counties.csv"
+  },
+  "sen_2022": {
+   "csv": "data/historical/AR_us_senate_2022_full_reversal_75_counties.csv"
+  },
+  "gov_2018": {
+   "csv": "data/historical/AR_governor_2018_full_reversal_75_counties.csv"
+  }
+ },
+ "charts": [
+  {
+   "file": "graphics/1_AR_governor_injection_removed.png",
+   "race": "gov_2026",
+   "values": {
+    "dem": 343057,
+    "rep": 477996,
+    "dem_after": 151204,
+    "rep_after_moved": 669849,
+    "removal_votes": 191853,
+    "margin_before_pts": -15.19,
+    "margin_moved_pts": -58.4,
+    "m": -49.4015,
+    "b": 18.5029
+   }
+  },
+  {
+   "file": "graphics/2_AR_us_senate_injection_removed.png",
+   "race": "sen_2026",
+   "values": {
+    "dem": 377108,
+    "rep": 481495,
+    "dem_after": 142610,
+    "rep_after_moved": 715993,
+    "removal_votes": 234498,
+    "margin_before_pts": -11.75,
+    "margin_moved_pts": -64.56,
+    "m": -52.2762,
+    "b": 22.3979
+   }
+  },
+  {
+   "file": "graphics/3_AR_secretary_of_state_injection_removed.png",
+   "race": "sos_2026",
+   "values": {
+    "dem": 348873,
+    "rep": 491308,
+    "dem_after": 142172,
+    "rep_after_moved": 698009,
+    "removal_votes": 206701,
+    "margin_before_pts": -16.18,
+    "margin_moved_pts": -63.13,
+    "m": -52.4247,
+    "b": 19.7829
+   }
+  },
+  {
+   "file": "graphics/4_AR_injected_votes_by_race.png",
+   "race": "all",
+   "values": {
+    "gov_2026": 191853,
+    "sen_2026": 234498,
+    "sos_2026": 206701
+   }
+  },
+  {
+   "file": "graphics/5_AR_governor_top10_counties.png",
+   "race": "gov_2026",
+   "values": {
+    "Pulaski": 34976,
+    "Benton": 24644,
+    "Washington": 21663,
+    "Saline": 8583,
+    "Faulkner": 8390,
+    "Sebastian": 7087,
+    "Garland": 6275,
+    "Craighead": 6010,
+    "Lonoke": 4131,
+    "Jefferson": 3534
+   }
+  },
+  {
+   "file": "graphics/6_AR_us_senate_top10_counties.png",
+   "race": "sen_2026",
+   "values": {
+    "Pulaski": 44179,
+    "Benton": 29189,
+    "Washington": 26136,
+    "Saline": 10672,
+    "Faulkner": 10541,
+    "Sebastian": 8835,
+    "Garland": 7764,
+    "Craighead": 7225,
+    "Lonoke": 5205,
+    "White": 4182
+   }
+  },
+  {
+   "file": "graphics/7_AR_secretary_of_state_top10_counties.png",
+   "race": "sos_2026",
+   "values": {
+    "Pulaski": 39292,
+    "Benton": 26026,
+    "Washington": 23225,
+    "Faulkner": 9212,
+    "Saline": 8977,
+    "Sebastian": 7872,
+    "Garland": 6683,
+    "Craighead": 6154,
+    "Lonoke": 4377,
+    "Jefferson": 3723
+   }
+  },
+  {
+   "file": "graphics/8_AR_historical_pattern_governor.png",
+   "race": "hist",
+   "values": {
+    "gov_2018": {
+     "m": -71.34,
+     "b": 16.84,
+     "r2": 0.88
+    },
+    "gov_2022": {
+     "m": -52.73,
+     "b": 18.7,
+     "r2": 0.78
+    },
+    "gov_2026": {
+     "m": -49.4,
+     "b": 18.5,
+     "r2": 0.79
+    }
+   }
+  }
+ ]
+}

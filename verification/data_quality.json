@@ -1,0 +1,292 @@
+{
+ "bulk_vs_api": [
+  {
+   "race": "gov_2022",
+   "county": "White",
+   "field": "dem",
+   "api": 4613,
+   "bulk": 4895,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2022",
+   "county": "White",
+   "field": "rep",
+   "api": 18010,
+   "bulk": 18856,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2022",
+   "county": "White",
+   "field": "other",
+   "api": 502,
+   "bulk": 527,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2022",
+   "county": "White",
+   "field": "race_total",
+   "api": 23125,
+   "bulk": 24278,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2022",
+   "county": "White",
+   "field": "prim_dem",
+   "api": 1083,
+   "bulk": 1169,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2022",
+   "county": "White",
+   "field": "prim_rep",
+   "api": 11349,
+   "bulk": 11851,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2022",
+   "county": "Conway",
+   "field": "dem",
+   "api": 2176,
+   "bulk": 2309,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2022",
+   "county": "Conway",
+   "field": "rep",
+   "api": 4481,
+   "bulk": 4535,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2022",
+   "county": "Conway",
+   "field": "other",
+   "api": 107,
+   "bulk": 108,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2022",
+   "county": "Conway",
+   "field": "race_total",
+   "api": 6764,
+   "bulk": 6952,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2022",
+   "county": "Conway",
+   "field": "prim_dem",
+   "api": 964,
+   "bulk": 1072,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2022",
+   "county": "Conway",
+   "field": "prim_rep",
+   "api": 2760,
+   "bulk": 2783,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "sen_2022",
+   "county": "White",
+   "field": "dem",
+   "api": 3732,
+   "bulk": 3970,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "sen_2022",
+   "county": "White",
+   "field": "rep",
+   "api": 18497,
+   "bulk": 19374,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "sen_2022",
+   "county": "White",
+   "field": "other",
+   "api": 823,
+   "bulk": 862,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "sen_2022",
+   "county": "White",
+   "field": "race_total",
+   "api": 23052,
+   "bulk": 24206,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "sen_2022",
+   "county": "White",
+   "field": "prim_dem",
+   "api": 1083,
+   "bulk": 1169,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "sen_2022",
+   "county": "White",
+   "field": "prim_rep",
+   "api": 11349,
+   "bulk": 11851,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "sen_2022",
+   "county": "Conway",
+   "field": "dem",
+   "api": 1856,
+   "bulk": 1978,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "sen_2022",
+   "county": "Conway",
+   "field": "rep",
+   "api": 4648,
+   "bulk": 4705,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "sen_2022",
+   "county": "Conway",
+   "field": "other",
+   "api": 212,
+   "bulk": 218,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "sen_2022",
+   "county": "Conway",
+   "field": "race_total",
+   "api": 6716,
+   "bulk": 6901,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "sen_2022",
+   "county": "Conway",
+   "field": "prim_dem",
+   "api": 964,
+   "bulk": 1072,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "sen_2022",
+   "county": "Conway",
+   "field": "prim_rep",
+   "api": 2760,
+   "bulk": 2783,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2018",
+   "county": "Conway",
+   "field": "dem",
+   "api": 1966,
+   "bulk": 2088,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2018",
+   "county": "Conway",
+   "field": "rep",
+   "api": 4339,
+   "bulk": 4391,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2018",
+   "county": "Conway",
+   "field": "other",
+   "api": 160,
+   "bulk": 164,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2018",
+   "county": "Conway",
+   "field": "race_total",
+   "api": 6465,
+   "bulk": 6643,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2018",
+   "county": "Conway",
+   "field": "prim_dem",
+   "api": 1379,
+   "bulk": 1482,
+   "bulk_votes_exceed_bulk_ballots": true
+  },
+  {
+   "race": "gov_2018",
+   "county": "Conway",
+   "field": "prim_rep",
+   "api": 996,
+   "bulk": 1007,
+   "bulk_votes_exceed_bulk_ballots": true
+  }
+ ],
+ "overballot": {
+  "gov_2026": [],
+  "sen_2026": [],
+  "sos_2026": [],
+  "gov_2022": [
+   {
+    "county": "Yell",
+    "race_total": 5289,
+    "ballots": 5033,
+    "excess": 256
+   }
+  ],
+  "sen_2022": [
+   {
+    "county": "Yell",
+    "race_total": 5262,
+    "ballots": 5033,
+    "excess": 229
+   }
+  ],
+  "gov_2018": [
+   {
+    "county": "Johnson",
+    "race_total": 7477,
+    "ballots": 7459,
+    "excess": 18
+   },
+   {
+    "county": "Fulton",
+    "race_total": 3832,
+    "ballots": 3807,
+    "excess": 25
+   },
+   {
+    "county": "Scott",
+    "race_total": 2879,
+    "ballots": 2878,
+    "excess": 1
+   }
+  ]
+ },
+ "white_2022_certified": {
+  "certified_dem": 4613,
+  "certified_rep": 18010,
+  "api_dem": 4613,
+  "api_rep": 18010,
+  "bulk_dem": 4895
+ }
+}
